@@ -1,7 +1,6 @@
 
 # Generalization w/ Multiple Models
 
-### [DKT 1조] Github: [bcaitech1/p4-dkt-DKTJHGSD](https://github.com/bcaitech1/p4-dkt-DKTJHGSD)
 
 
 
